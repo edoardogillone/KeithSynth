@@ -1,0 +1,37 @@
+KEITHSYNTH 1.0
+------------------------------------------------------------
+KEITHSYNTH FREEWARE LICENCE / LICENZA FREEWARE - v1.0
+Copyright (c) 2026 Edoardo Gillone. All rights reserved / Tutti i diritti riservati.
+
+[EN]
+1. This version of KeithSynth is free of charge. You may install and use it on any number of
+   computers, for personal and commercial purposes, including the production, performance,
+   recording and sale of music made with it. Music and sounds you create belong to you.
+2. You may redistribute it only free of charge and only in its original, unmodified form,
+   together with this licence. Selling it, bundling it with paid products, or redistributing
+   modified copies requires the author's written permission.
+3. You may not decompile or modify the software, except where the law expressly allows it.
+4. The software is provided "AS IS", without warranty of any kind. The author is not liable
+   for any damage arising from its use, to the maximum extent permitted by law.
+5. Donations are voluntary and do not purchase any additional right, support or feature.
+6. Future versions may be released under different terms.
+
+[IT]
+1. Questa versione di KeithSynth e' gratuita. Puoi installarla e usarla su qualsiasi numero di
+   computer, per scopi personali e commerciali, compresa la produzione, l'esecuzione dal vivo,
+   la registrazione e la vendita della musica creata. La musica e i suoni che crei sono tuoi.
+2. Puoi ridistribuirla solo gratuitamente e solo nella forma originale e non modificata,
+   insieme a questa licenza. Venderla, includerla in prodotti a pagamento o distribuirne copie
+   modificate richiede il permesso scritto dell'autore.
+3. Non e' consentito decompilare o modificare il software, salvo nei casi previsti dalla legge.
+4. Il software e' fornito "COSI' COM'E'", senza garanzie di alcun tipo. Nei limiti consentiti
+   dalla legge, l'autore non risponde di danni derivanti dal suo uso.
+5. Le donazioni sono volontarie e non danno diritto a licenze, assistenza o funzioni aggiuntive.
+6. Le versioni future potranno essere distribuite con condizioni diverse.
+
+------------------------------------------------------------
+THIRD-PARTY COMPONENTS / COMPONENTI DI TERZE PARTI
+- JUCE framework (c) Raw Material Software Limited - www.juce.com,
+  used under the JUCE licence (Starter tier).
+- VST is a trademark of Steinberg Media Technologies GmbH. VST 3 SDK (c) Steinberg Media
+  Technologies GmbH, licensed under the MIT License (VST 3.8 and later).
