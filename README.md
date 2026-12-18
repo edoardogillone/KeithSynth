@@ -6,7 +6,7 @@
 <p align="center"><b>Virtual analogue synthesizer for Windows</b><br>by Edoardo Gillone</p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇ Download / Scarica</b></a> ·
+  <a href="https://github.com/edoardogillone/KeithSynth/raw/main/release/KeithSynth-1.0-Setup.msi"><b>⬇ Download KeithSynth 1.0 (MSI)</b></a> ·
   <a href="#italiano">Italiano</a> · <a href="#english">English</a>
 </p>
 
@@ -31,7 +31,7 @@
 Windows 10 o 11 a 64 bit.
 
 ### Installazione
-1. Scarica **KeithSynth-1.0-Setup.msi** dalla pagina [Releases](../../releases/latest).
+1. Scarica **[KeithSynth-1.0-Setup.msi](https://github.com/edoardogillone/KeithSynth/raw/main/release/KeithSynth-1.0-Setup.msi)**.
 2. Fai doppio clic sul file e segui l'installazione.
 3. Trovi KeithSynth nel menu Start e sul desktop. Il plugin VST3 viene installato in `C:\Program Files\Common Files\VST3`.
 
@@ -64,7 +64,7 @@ Se KeithSynth ti piace puoi fare una donazione con il pulsante **DONATE** nel pr
 Windows 10 or 11, 64-bit.
 
 ### Installation
-1. Download **KeithSynth-1.0-Setup.msi** from the [Releases](../../releases/latest) page.
+1. Download **[KeithSynth-1.0-Setup.msi](https://github.com/edoardogillone/KeithSynth/raw/main/release/KeithSynth-1.0-Setup.msi)**.
 2. Double-click the file and follow the installer.
 3. KeithSynth appears in the Start menu and on the desktop. The VST3 plug-in is installed in `C:\Program Files\Common Files\VST3`.
 
@@ -75,6 +75,13 @@ Freeware: free for personal and commercial use (the music you make is yours). It
 
 ### Support the project
 If you like KeithSynth you can make a donation with the **DONATE** button in the program.
+
+### Checksum (KeithSynth-1.0-Setup.msi)
+- MD5: `34dcde6f500cd7f2cf7001216e4f37a5`
+- SHA-256: `799bd658212f6001630e0c1e69f797aca8d2ba50ba93f128d690ed349ccc2660`
+
+L'installer non è ancora firmato: se Windows mostra "Windows ha protetto il PC" clicca *Ulteriori informazioni > Esegui comunque*.
+The installer is not signed yet: if Windows shows "Windows protected your PC" click *More info > Run anyway*.
 
 ---
 

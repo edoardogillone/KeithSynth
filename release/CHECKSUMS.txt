@@ -1,0 +1,3 @@
+KeithSynth-1.0-Setup.msi
+MD5:     34dcde6f500cd7f2cf7001216e4f37a5
+SHA-256: 799bd658212f6001630e0c1e69f797aca8d2ba50ba93f128d690ed349ccc2660
